@@ -1,0 +1,11 @@
+id: Custom Message Logging
+name: Custom Message Logging
+description: Policy for logging messages
+category: Custom
+type: custom
+resourceLevelSupported: true
+encryptionSupported: false
+standalone: true
+requiredCharacteristics: []
+providedCharacteristics: []
+configuration: []
